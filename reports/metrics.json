@@ -1,0 +1,109 @@
+{
+  "logistic": {
+    "model": "logistic",
+    "n_samples": 8000,
+    "churn_rate": 0.3521,
+    "cv_roc_auc_mean": 0.7918,
+    "cv_roc_auc_std": 0.0071,
+    "test_roc_auc": 0.7742,
+    "test_pr_auc": 0.637,
+    "classification_report": {
+      "0": {
+        "precision": 0.8165467625899281,
+        "recall": 0.7006172839506173,
+        "f1-score": 0.7541528239202658,
+        "support": 1296.0
+      },
+      "1": {
+        "precision": 0.5630630630630631,
+        "recall": 0.7102272727272727,
+        "f1-score": 0.628140703517588,
+        "support": 704.0
+      },
+      "accuracy": 0.704,
+      "macro avg": {
+        "precision": 0.6898049128264956,
+        "recall": 0.705422278338945,
+        "f1-score": 0.6911467637189269,
+        "support": 2000.0
+      },
+      "weighted avg": {
+        "precision": 0.7273205003564717,
+        "recall": 0.704,
+        "f1-score": 0.7097965575385232,
+        "support": 2000.0
+      }
+    }
+  },
+  "gradient_boosting": {
+    "model": "gradient_boosting",
+    "n_samples": 8000,
+    "churn_rate": 0.3521,
+    "cv_roc_auc_mean": 0.7638,
+    "cv_roc_auc_std": 0.009,
+    "test_roc_auc": 0.7599,
+    "test_pr_auc": 0.6234,
+    "classification_report": {
+      "0": {
+        "precision": 0.7596626844694307,
+        "recall": 0.8341049382716049,
+        "f1-score": 0.7951452739977933,
+        "support": 1296.0
+      },
+      "1": {
+        "precision": 0.6273830155979203,
+        "recall": 0.5142045454545454,
+        "f1-score": 0.565183450429352,
+        "support": 704.0
+      },
+      "accuracy": 0.7215,
+      "macro avg": {
+        "precision": 0.6935228500336755,
+        "recall": 0.6741547418630751,
+        "f1-score": 0.6801643622135727,
+        "support": 2000.0
+      },
+      "weighted avg": {
+        "precision": 0.7131002410266591,
+        "recall": 0.7215,
+        "f1-score": 0.714198712101702,
+        "support": 2000.0
+      }
+    }
+  },
+  "selected_model": "logistic",
+  "top_features": [
+    {
+      "feature": "contract",
+      "importance": 0.1298
+    },
+    {
+      "feature": "tenure_months",
+      "importance": 0.0992
+    },
+    {
+      "feature": "payment_method",
+      "importance": 0.0231
+    },
+    {
+      "feature": "num_support_calls",
+      "importance": 0.0108
+    },
+    {
+      "feature": "internet_service",
+      "importance": 0.0107
+    },
+    {
+      "feature": "tech_support",
+      "importance": 0.0081
+    },
+    {
+      "feature": "monthly_charges",
+      "importance": 0.0076
+    },
+    {
+      "feature": "senior_citizen",
+      "importance": 0.0043
+    }
+  ]
+}
